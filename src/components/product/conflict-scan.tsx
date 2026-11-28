@@ -55,7 +55,7 @@ function deriveFindings(records: VaultRecord[], members: Member[]): Finding[] {
     out.push({
       id: "padd",
       severity: "crit",
-      title: "The person authorised to direct disposition may be wrong",
+      title: "The person authorized to direct disposition may be wrong",
       detail:
         "The emergency-data form on file predates a divorce and remarriage. Whoever it names holds the authority — and it is not the person the circle suggests it should be.",
       sources: [stale.title, "Circle"],
@@ -110,7 +110,7 @@ function deriveFindings(records: VaultRecord[], members: Member[]): Finding[] {
       severity: "warn",
       title: `${expired.length} invitation${expired.length > 1 ? "s have" : " has"} not been accepted`,
       detail:
-        "An unaccepted invite grants nothing. Until each person enrols on their own device they cannot see anything, and they cannot act as a key-holder.",
+        "An unaccepted invite grants nothing. Until each person enrolls on their own device they cannot see anything, and they cannot act as a key-holder.",
       sources: ["Circle"],
       action: "Chase them. This one is genuinely your job, not ours.",
     });

@@ -89,7 +89,7 @@ export function PlanHero() {
         <Reveal delay={0.5} y={14}>
           <p className="mx-auto mt-6 max-w-2xl text-[16px] leading-relaxed text-muted text-pretty">
             N.O.K. bridges secure asset orchestration, private family networking and legacy
-            transfer — so you can organise your legal, financial and personal affairs while
+            transfer — so you can organize your legal, financial and personal affairs while
             your loved ones stay connected and guided through life&apos;s key transitions.
             Built for iOS and Android, fully available on the web.
           </p>
@@ -208,7 +208,7 @@ export function PlanAccess() {
             <Reveal delay={0.14}>
               <p className="mt-5 text-[15px] leading-relaxed text-muted text-pretty">
                 The primary user invites loved ones and benefactors by mobile number. Invites
-                carry cryptographic tokens tied to a permission role. Recipients enrol with
+                carry cryptographic tokens tied to a permission role. Recipients enroll with
                 native device biometrics, which unlock local keys and grant zero-knowledge
                 access to the vaults and feeds designated for them.
               </p>
@@ -311,7 +311,7 @@ export function PlanRollout() {
           </Reveal>
           <Reveal delay={0.08}>
             <h2 className="mt-5 font-display text-[clamp(1.85rem,3.6vw,2.6rem)] leading-[1.06] text-balance">
-              Free to fifty thousand, then monetise.
+              Free to fifty thousand, then monetize.
             </h2>
           </Reveal>
         </div>

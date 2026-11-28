@@ -30,7 +30,7 @@ export const PLAN_MODULES: PlanModule[] = [
     n: "01",
     title: "Memories & Family Sharing",
     blurb:
-      "A personalised repository and private media wall for messages, photos, videos, announcements and family stories, shared with key relatives and trusted relationships.",
+      "A personalized repository and private media wall for messages, photos, videos, announcements and family stories, shared with key relatives and trusted relationships.",
     features: ["Private media wall", "Family announcements", "Story archive", "Shared albums"],
   },
   {
@@ -38,7 +38,7 @@ export const PLAN_MODULES: PlanModule[] = [
     n: "02",
     title: "Trusts & Wills",
     blurb:
-      "Legal document organisation and creation tools for estate planning, guardianship assignments, pre-need planning and legal asset transfers.",
+      "Legal document organization and creation tools for estate planning, guardianship assignments, pre-need planning and legal asset transfers.",
     features: ["Document creation", "Guardianship", "Pre-need planning", "Asset transfer"],
     gate: "Document generation by a non-lawyer is unauthorized practice of law in most states, and unsettled where AI drafts the text.",
   },
@@ -47,7 +47,7 @@ export const PLAN_MODULES: PlanModule[] = [
     n: "03",
     title: "Calendars & Bill Pay",
     blurb:
-      "Centralised family calendars and financial scheduling for lifecycle dates, family events, recurring bill obligations and shared financial responsibilities.",
+      "Centralized family calendars and financial scheduling for lifecycle dates, family events, recurring bill obligations and shared financial responsibilities.",
     features: ["Shared calendar", "Recurring bill pay", "Split responsibilities", "Due reminders"],
     gate: "Receiving funds to pay a third party's obligations is money transmission. 40–50 state coverage runs $500K–$2M before the first bill is paid.",
   },
@@ -107,26 +107,26 @@ export const PLAN_CHANNELS = [
     name: "Funeral Home Partner Network",
     role: "Primary marketers",
     detail:
-      "Co-branded and white-labelled onboarding given to families during pre-need and aftercare counselling.",
+      "Co-branded and white-labeled onboarding given to families during pre-need and aftercare counseling.",
     kpi: "40% of B2B enterprise acquisition volume",
   },
   {
     name: "B2B2C Financial & Legal",
     role: "Enterprise",
     detail:
-      "White-labelled platforms offered through wealth advisors, family offices, estate planning attorneys and insurance providers.",
+      "White-labeled platforms offered through wealth advisors, family offices, estate planning attorneys and insurance providers.",
     kpi: "35% of total platform user acquisition",
   },
   {
     name: "Direct-to-Consumer",
     role: "D2C",
     detail:
-      "App store optimisation, content marketing on family organisation and legacy planning, and viral family invite loops.",
+      "App store optimization, content marketing on family organization and legacy planning, and viral family invite loops.",
     kpi: "Customer acquisition cost under $85",
   },
   {
     name: "E-Commerce Marketplace",
-    role: "Monetisation",
+    role: "Monetization",
     detail:
       "In-app marketplace fees for service partners, legal document templates, memorial goods, diagnostic health testing and gifting.",
     kpi: "ARPU expansion",
@@ -145,7 +145,7 @@ export const PLAN_STAGES = [
   {
     stage: "Stage 2",
     months: "Months 6–10",
-    title: "Expansion & monetisation transition",
+    title: "Expansion & monetization transition",
     detail:
       "Expand feature adoption and move free members into structured subscription tiers. Scale B2B integrations and funeral home distribution.",
     target: "Subscription conversion",
@@ -155,8 +155,8 @@ export const PLAN_STAGES = [
     months: "Months 10–13",
     title: "Full market integration",
     detail:
-      "Full feature rollout, marketplace monetisation, diagnostic health testing integration and extended legacy services across all demographics.",
-    target: "CAC & retention optimisation",
+      "Full feature rollout, marketplace monetization, diagnostic health testing integration and extended legacy services across all demographics.",
+    target: "CAC & retention optimization",
   },
 ];
 

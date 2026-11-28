@@ -376,7 +376,7 @@ export default function GuidePage() {
             <p className="mt-6 max-w-2xl text-[13.5px] leading-relaxed text-faint">
               That split is deliberate. The parts that are hard to believe are the parts
               that are real; the parts that are expensive to build are the parts that are
-              honestly labelled as not built.
+              honestly labeled as not built.
             </p>
           </Reveal>
         </section>

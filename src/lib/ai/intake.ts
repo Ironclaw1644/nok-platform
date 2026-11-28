@@ -98,10 +98,10 @@ Rules, in order of importance:
    confidence "low" and say so in flags. An honest gap is useful; a confident
    guess is the thing that gets a family sent to the wrong office.
 2. Extract only what the document actually says. Do not infer, complete, or
-   normalise beyond obvious formatting.
+   normalize beyond obvious formatting.
 3. Do not give advice. You are not interpreting the document, assessing
    eligibility, or suggesting what anyone should do about it.
-4. If you do not recognise the document, say what it appears to be and set
+4. If you do not recognize the document, say what it appears to be and set
    formKey to null. A wrong form number is worse than no form number.
 
 Call the file_document tool exactly once with your result.`;

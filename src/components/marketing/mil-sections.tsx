@@ -237,13 +237,13 @@ export function AtScale() {
             </Reveal>
             <Reveal delay={0.08}>
               <h2 className="mt-5 font-display text-[clamp(1.85rem,3.6vw,2.6rem)] leading-[1.06] text-balance">
-                An organisation sees the score. Never the document.
+                An organization sees the score. Never the document.
               </h2>
             </Reveal>
             <Reveal delay={0.14}>
               <p className="mt-5 text-[15px] leading-relaxed text-muted text-pretty">
                 This is the line the whole institutional model rests on. A unit, a veterans
-                service organisation or a state department of veterans affairs can see that
+                service organization or a state department of veterans affairs can see that
                 a population has gaps, and can act on that — outreach, a records drive, a
                 pre-need filing day. What they cannot see is a single person&apos;s file.
               </p>
@@ -251,7 +251,7 @@ export function AtScale() {
             <Reveal delay={0.2}>
               <p className="mt-4 text-[15px] leading-relaxed text-muted text-pretty">
                 Readiness aggregates. Records do not. If that boundary is not absolute, no
-                service member enrols, and a readiness product with no enrolment is a
+                service member enrolls, and a readiness product with no enrollment is a
                 spreadsheet.
               </p>
             </Reveal>

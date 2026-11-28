@@ -88,7 +88,7 @@ for (const brand of ["nok", "nokm"] as const) {
       );
     });
 
-    test(`${brand}: status colours pass AA on --${ground}`, () => {
+    test(`${brand}: status colors pass AA on --${ground}`, () => {
       for (const fg of ["ok", "warn", "crit", "accent"] as const) {
         const r = ratio(t[fg], t[ground]);
         assert.ok(

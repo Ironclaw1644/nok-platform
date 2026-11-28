@@ -83,7 +83,7 @@ const INSTITUTIONAL = [
     price: "Revenue share or flat",
     line: "Co-branded onboarding for client families.",
     features: [
-      "White-labelled setup flow",
+      "White-labeled setup flow",
       "Referral tracking",
       "Family record handover at need",
     ],
@@ -183,7 +183,7 @@ export function Pricing() {
             <Reveal delay={0.14}>
               <p className="mt-5 text-[15px] leading-relaxed text-muted text-pretty">
                 Consumer subscriptions in this category churn. Every company that grew in
-                it sells to an organisation instead — and an organisation has a budget
+                it sells to an organization instead — and an organization has a budget
                 line, a renewal date and a reason to care that a consumer does not.
               </p>
             </Reveal>
@@ -220,7 +220,7 @@ export function Pricing() {
               Competitor prices cited above were verified in September 2026 and are listed
               in the research notes. Institutional pricing is deliberately unquoted — it
               depends on population size and on whether the buyer is a unit, a veterans
-              service organisation or a state department, and quoting a number before
+              service organization or a state department, and quoting a number before
               that conversation is how you leave money on the table.
             </p>
           </Reveal>

@@ -107,7 +107,7 @@ const STEPS = [
   {
     n: "Two",
     title: "You ask one person",
-    body: "An invite goes by text. They enrol on their own phone with Face ID and answer one question, not forty. Each answer fills a row that everyone in the circle can see filled.",
+    body: "An invite goes by text. They enroll on their own phone with Face ID and answer one question, not forty. Each answer fills a row that everyone in the circle can see filled.",
   },
   {
     n: "Three",

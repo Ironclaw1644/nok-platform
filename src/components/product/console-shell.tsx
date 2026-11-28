@@ -85,7 +85,7 @@ export function ConsoleShell({ children }: { children: ReactNode }) {
             </p>
           </div>
           <div className="text-right">
-            <div className="label-micro">Authorised to direct disposition</div>
+            <div className="label-micro">Authorized to direct disposition</div>
             <div className="mt-1.5 text-[13px] text-ink">{DEMO_PROFILE.padd}</div>
           </div>
         </div>

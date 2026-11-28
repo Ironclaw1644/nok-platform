@@ -61,7 +61,7 @@ export function MembersPanel({ members }: { members: Member[] }) {
                   <div className="-mt-1">
                     <p className="text-[13px] text-ink">Invitation queued.</p>
                     <p className="mt-1 text-[12.5px] leading-relaxed text-faint">
-                      The recipient enrols a passkey on their own device before they can see
+                      The recipient enrolls a passkey on their own device before they can see
                       anything. Until they do, the invite holds a permission role and no
                       content — an unopened invite discloses nothing.
                     </p>
@@ -76,7 +76,7 @@ export function MembersPanel({ members }: { members: Member[] }) {
                     <Input placeholder="Daughter, executor, attorney…" />
                   </Field>
                   <div className="flex items-center justify-between gap-3">
-                    <span className="text-[12px] text-faint">Tier is set after they enrol.</span>
+                    <span className="text-[12px] text-faint">Tier is set after they enroll.</span>
                     <Button size="sm" onClick={() => setSent(true)}>
                       Send invite
                     </Button>
